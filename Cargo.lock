@@ -2377,9 +2377,9 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "rusty_ulid"
-version = "2.0.2"
+version = "2.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "50dd057eddb1e4ac1d9eaebc705fd2d5822992ac67e3c627ebca28e02dfb83a7"
+checksum = "773470094f5b7ac84196a7333f8a222d8a361fa20b7a3e7209bba5d0b75cef58"
 dependencies = [
  "rand 0.10.5",
  "serde",
