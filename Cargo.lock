@@ -2154,7 +2154,7 @@ dependencies = [
  "rmp-serde",
  "rsa",
  "rustis",
- "rusty_ulid",
+ "rusty_ulid 2.0.3",
  "serde",
  "serde_json",
  "sha2 0.11.3",
@@ -2185,7 +2185,7 @@ dependencies = [
  "rhiaqey-sdk-rs",
  "rmp-serde",
  "rsa",
- "rusty_ulid",
+ "rusty_ulid 3.0.0",
  "serde",
  "serde_json",
  "sha256",
@@ -2377,13 +2377,23 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "rusty_ulid"
-version = "2.0.2"
+version = "2.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "50dd057eddb1e4ac1d9eaebc705fd2d5822992ac67e3c627ebca28e02dfb83a7"
+checksum = "773470094f5b7ac84196a7333f8a222d8a361fa20b7a3e7209bba5d0b75cef58"
 dependencies = [
  "rand 0.10.5",
  "serde",
  "time",
+]
+
+[[package]]
+name = "rusty_ulid"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5c7ab372df99368d85e31cdf465c896d7189ccbc84edd1b2f488bde985688dbb"
+dependencies = [
+ "rand 0.10.5",
+ "serde",
 ]
 
 [[package]]
